@@ -1,7 +1,16 @@
 # Kur’an İlim Yolculuğum
 
-Türkçe arayüzlü, mobil uyumlu çevrimiçi Kur’an okuma ve öğrenme uygulaması.
+Mobil uyumlu Türkçe Kur’an okuma ve öğrenme uygulaması.
 
-Netlify dağıtımı: Build command boş, Publish directory `.`.
+## Netlify
+Statik site. Build command boş; publish directory `.`. GitHub `main` dalına gönderilen değişiklikler otomatik yayımlanır.
 
-Sure ve ayet verileri AlQuran Cloud API üzerinden çevrimiçi alınır. Meal isteği `tr.diyanet` edisyonunu kullanır; erişim ve kullanım koşulları sağlayıcıya bağlıdır. Ses kaydı Arap okuyucu Mishary Rashid Alafasy'ye aittir; Türk okuyucu kaydı değildir. İlim başlıkları başlangıç düzeyinde genel açıklamalardır. Kişisel notlar ve son sure bilgisi tarayıcıda saklanır. Dış kaynakların lisans ve atıf şartlarını kontrol edin.
+## Özellikler
+- 114 sure listesi, arama ve sure detayları
+- Arapça ayet metni ve Türkçe meal edisyonu (AlQuran Cloud API)
+- Ayet ses kaydı (Mishary Rashid Alafasy, Arapça tilavet)
+- Son okuma konumu, sure tamamlama takibi, ayet kaydetme ve kişisel notlar (tarayıcı localStorage)
+- Başlangıç düzeyinde Kur’an ilimleri ve konu başlıkları
+
+## Kaynak ve doğruluk notu
+Meal erişimi ve yeniden kullanım koşulları sağlayıcıya bağlıdır. Ses kaydı Türk okuyucu kaydı değildir. Uygulamada Türkçe telaffuz, hadis metni, tefsir alıntısı veya nüzul rivayeti uydurulmaz; ayrıntılı içerik eklenirken doğrulanabilir kaynak ve kullanım izni gerekir. Kişisel kayıtlar cihazdaki tarayıcıda saklanır; farklı cihazlarla otomatik eşitlenmez.
